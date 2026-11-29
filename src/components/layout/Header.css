@@ -1,0 +1,52 @@
+.header {
+  height: 75px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 30px;
+}
+
+.header-title h2 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.header-user {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.notification-button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #64748b;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #334155;
+}
+
+.user-info div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.user-info strong {
+  font-size: 13px;
+}
+
+.user-info span {
+  font-size: 11px;
+  color: #64748b;
+}

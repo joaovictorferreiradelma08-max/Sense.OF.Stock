@@ -1,0 +1,38 @@
+.dashboard-heading {
+  margin-bottom: 25px;
+}
+
+.dashboard-heading h1 {
+  font-size: 24px;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.dashboard-heading p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.dashboard-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.dashboard-card span {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.dashboard-card h2 {
+  margin-top: 12px;
+  font-size: 28px;
+  color: #0f172a;
+}
